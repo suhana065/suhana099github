@@ -1,0 +1,28 @@
+body{
+    background-color: #eef9fb;
+    font-family: Arial, sans-serif;
+}
+h1{
+    margin-left: 50px;
+}
+.container{
+    
+    gap: 20px;
+    margin:50px;
+
+}
+.sub_container{
+    display: inline-block;
+    background: white;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px lightgray;
+    margin: 20px;
+}
+.sub_container h3{
+    color: #333;
+}
+.sub_container p{
+    color: gray;
+}

@@ -1,0 +1,21 @@
+h2,p{
+    text-align:center;
+}
+span{
+    color: green;
+}
+body{
+    background: rgb(231, 218, 218);
+    text-align:center;
+
+}
+
+.container div{
+    background-color: white;
+    width: 300px;
+    display: inline-block;
+}
+
+.container{
+    margin-top: 300px;
+}

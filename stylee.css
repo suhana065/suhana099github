@@ -1,0 +1,13 @@
+dic{border: 2px solid green;
+/* display:block; */
+/* width: 100%; */
+/* height: auto */
+/* new div occurs in new line  */
+}
+span{
+    /* display:inline; */
+    border:4px dashes purple;
+    /* width: auto; */
+    /* height:auto; */
+    /* new span occurs on the asme line until there is space remaining */
+}
